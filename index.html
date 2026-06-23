@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영어권 어학연수 안내 | 종로유학원 대구지사 최재봉 팀장</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== DESIGN TOKENS ===== */
+:root {
+  --color-primary-50:  #FFF1EE;
+  --color-primary-100: #FFDED7;
+  --color-primary-200: #FFB9AC;
+  --color-primary-300: #FB8E7A;
+  --color-primary-400: #F26350;
+  --color-primary-500: #E73C28;
+  --color-primary-600: #CC2D1B;
+  --color-primary-700: #A62313;
+  --color-accent-50:  #EAF4FB;
+  --color-accent-100: #C9E2F5;
+  --color-accent-300: #6FB4E6;
+  --color-accent-500: #2188D9;
+  --color-accent-600: #1A6FB5;
+  --color-accent-700: #155A93;
+  --color-warm-100: #FFF0CC;
+  --color-warm-300: #FFD166;
+  --color-warm-500: #F5A623;
+  --color-warm-700: #B97608;
+  --color-neutral-0:    #FFFFFF;
+  --color-neutral-50:   #FAF9F8;
+  --color-neutral-100:  #F3F1EF;
+  --color-neutral-200:  #E7E3E0;
+  --color-neutral-300:  #D5CFCB;
+  --color-neutral-400:  #B4ADA8;
+  --color-neutral-500:  #8C857F;
+  --color-neutral-600:  #6B645F;
+  --color-neutral-700:  #4E4844;
+  --color-neutral-800:  #3E393D;
+  --color-neutral-900:  #2A2629;
+  --color-success-bg: #E4F5EA;
+  --color-success-fg: #1F8A4C;
+  --color-warning-bg: #FFF1D6;
+  --color-warning-fg: #B07208;
+  --color-error-bg:   #FFE7E2;
+  --color-error-fg:   #CC2D1B;
+  --bg-base:     #FFFFFF;
+  --bg-subtle:   #FAF9F8;
+  --bg-muted:    #F3F1EF;
+  --bg-inverse:  #2A2629;
+  --text-primary:    #2A2629;
+  --text-secondary:  #6B645F;
+  --text-tertiary:   #8C857F;
+  --border-subtle:  #F3F1EF;
+  --border-default: #E7E3E0;
+  --border-strong:  #D5CFCB;
+  --border-focus:   #2A2629;
+  --font-sans: "Inter", "Noto Sans KR", -apple-system, sans-serif;
+  --font-display: "Inter", "Noto Sans KR", -apple-system, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font-sans); color: var(--text-primary); background: var(--bg-base); -webkit-font-smoothing: antialiased; }
+h1,h2,h3,h4,p,figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button, input, select { font: inherit; color: inherit; }
+section { scroll-margin-top: 88px; }
+
+/* ===== ANIMATIONS ===== */
+@keyframes jnUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+.anim-up { animation: jnUp .5s var(--ease-out) both; }
+.anim-up-delay { animation: jnUp .6s var(--ease-out) both; }
+
+/* ===== PHOTO MOODS ===== */
+[data-photos="warm"] img { filter: saturate(1.12) sepia(0.18) brightness(1.02); }
+[data-photos="bw"] img { filter: grayscale(1) contrast(1.05); }
+[data-photos="color"] img { filter: none; }
+
+/* ===== HEADER ===== */
+.site-header {
+  position: sticky; top: 0; z-index: 80;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.header-inner {
+  max-width: 1200px; margin: 0 auto;
+  height: 72px; padding: 0 32px;
+  display: flex; align-items: center; gap: 28px;
+}
+.header-logo { height: 30px; width: auto; }
+.header-nav { display: flex; gap: 26px; margin-left: 6px; }
+.header-nav a { font: 500 14px/1 var(--font-sans); color: var(--text-secondary); transition: color .2s; }
+.header-nav a:hover { color: var(--text-primary); }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+.header-phone { font: 600 14px/1 var(--font-sans); color: var(--text-primary); }
+.btn-primary {
+  display: inline-flex; align-items: center; padding: 10px 18px;
+  background: var(--color-primary-500); color: #fff;
+  border-radius: 9999px; font: 700 14px/1 var(--font-sans);
+  box-shadow: 0 4px 12px rgba(231,60,40,0.26);
+  transition: background .2s, transform .2s;
+}
+.btn-primary:hover { background: var(--color-primary-600); transform: translateY(-1px); }
+.btn-primary-lg {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 15px 26px; background: var(--color-primary-500); color: #fff;
+  border-radius: 9999px; font: 700 16px/1 var(--font-sans);
+  box-shadow: 0 8px 22px rgba(231,60,40,0.3);
+  transition: background .2s, transform .2s;
+}
+.btn-primary-lg:hover { background: var(--color-primary-600); transform: translateY(-2px); }
+.btn-outline-lg {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 15px 26px; background: #fff; color: var(--text-primary);
+  border: 1px solid var(--border-default); border-radius: 9999px;
+  font: 700 16px/1 var(--font-sans); transition: border-color .2s;
+}
+.btn-outline-lg:hover { border-color: var(--color-primary-300); }
+
+/* ===== HERO SECTIONS ===== */
+.hero { display: none; }
+.hero.active { display: block; }
+
+/* Hero A */
+.hero-a { background: linear-gradient(180deg,#FFF7F4 0%,var(--bg-base) 78%); overflow: hidden; }
+.hero-a-inner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 64px 32px 56px;
+  display: grid; grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px; align-items: center;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 14px; background: #fff;
+  border: 1px solid var(--color-primary-200); border-radius: 9999px;
+  font: 700 12px/1 var(--font-sans); color: var(--color-primary-600); letter-spacing: 0.02em;
+}
+.hero-h1 {
+  font: 900 52px/1.1 var(--font-display); letter-spacing: -0.025em;
+  color: var(--text-primary); margin: 20px 0 0;
+}
+.hero-h1 .accent { color: var(--color-primary-500); }
+.hero-sub { font: 400 18px/1.65 var(--font-sans); color: var(--text-secondary); margin: 20px 0 0; max-width: 480px; }
+.hero-ctas { display: flex; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+.hero-stats { display: flex; gap: 22px; margin-top: 34px; flex-wrap: wrap; align-items: center; }
+.hero-stat-val { font: 900 26px/1 var(--font-display); color: var(--text-primary); }
+.hero-stat-label { font: 500 13px/1.3 var(--font-sans); color: var(--text-tertiary); margin-top: 5px; }
+.hero-divider { width: 1px; background: var(--border-default); align-self: stretch; }
+
+/* Manager card */
+.manager-card {
+  background: #fff; border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(42,38,41,0.14);
+  padding: 28px; border: 1px solid var(--border-subtle);
+}
+.manager-card-head { display: flex; align-items: center; gap: 16px; }
+.manager-avatar-wrap { position: relative; flex: none; }
+.manager-avatar { width: 96px; height: 96px; border-radius: 9999px; object-fit: cover; border: 3px solid var(--color-primary-100); }
+.manager-online { position: absolute; bottom: 0; right: 0; width: 26px; height: 26px; background: var(--color-success-fg); border: 3px solid #fff; border-radius: 9999px; }
+.manager-name { font: 900 22px/1.1 var(--font-display); color: var(--text-primary); }
+.manager-title-sm { font: 600 14px/1 var(--font-sans); color: var(--text-secondary); }
+.manager-branch { font: 500 14px/1.3 var(--font-sans); color: var(--text-tertiary); margin-top: 6px; }
+.manager-badge { font: 700 11px/1 var(--font-sans); color: var(--color-warm-700); background: var(--color-warm-100); padding: 5px 9px; border-radius: 9999px; margin-top: 9px; display: inline-block; }
+.card-divider { height: 1px; background: var(--border-subtle); margin: 20px 0; }
+.manager-contact { display: flex; flex-direction: column; gap: 12px; }
+.manager-contact a, .manager-contact div {
+  display: flex; align-items: center; gap: 12px;
+}
+.contact-icon {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: grid; place-items: center; font-size: 17px; flex: none;
+}
+.contact-icon-phone { background: var(--color-primary-50); }
+.contact-icon-mail { background: var(--color-accent-50); }
+.contact-icon-kakao { background: var(--color-warm-100); font: 700 15px/1 var(--font-sans); color: var(--color-warm-700); font-size: 12px; }
+.contact-text { font: 600 15px/1 var(--font-sans); color: var(--text-primary); }
+.card-cta {
+  display: flex; align-items: center; justify-content: center;
+  margin-top: 20px; padding: 13px;
+  background: var(--color-primary-500); color: #fff;
+  border-radius: 14px; font: 700 15px/1 var(--font-sans);
+  transition: background .2s;
+}
+.card-cta:hover { background: var(--color-primary-600); }
+
+/* Hero B */
+.hero-b { padding: 24px 32px 0; }
+.hero-b-inner {
+  max-width: 1200px; margin: 0 auto;
+  position: relative; border-radius: 28px; overflow: hidden;
+  min-height: 540px; display: flex; align-items: flex-end;
+}
+.hero-b-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-b-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg,rgba(42,38,41,0.1) 0%,rgba(42,38,41,0.35) 45%,rgba(42,38,41,0.9) 100%);
+}
+.hero-b-content { position: relative; padding: 52px; color: #fff; width: 100%; }
+.hero-b-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 14px; background: var(--color-primary-500);
+  border-radius: 9999px; font: 700 12px/1 var(--font-sans);
+}
+.hero-b-h1 { font: 900 54px/1.08 var(--font-display); letter-spacing: -0.025em; margin: 18px 0 0; max-width: 760px; }
+.hero-b-sub { font: 400 18px/1.6 var(--font-sans); color: rgba(255,255,255,0.9); margin: 16px 0 0; max-width: 560px; }
+.hero-b-ctas { display: flex; gap: 14px; margin-top: 30px; flex-wrap: wrap; align-items: center; }
+.hero-b-manager-chip {
+  display: flex; align-items: center; gap: 11px;
+  background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28);
+  padding: 8px 16px 8px 8px; border-radius: 9999px;
+  backdrop-filter: blur(6px);
+}
+.hero-b-manager-chip img { width: 40px; height: 40px; border-radius: 9999px; object-fit: cover; }
+.hero-b-flags { display: flex; gap: 18px; margin-top: 34px; flex-wrap: wrap; font: 600 14px/1 var(--font-sans); color: rgba(255,255,255,0.92); }
+
+/* Hero C */
+.hero-c { background: var(--bg-subtle); border-bottom: 1px solid var(--border-subtle); }
+.hero-c-inner { max-width: 1200px; margin: 0 auto; padding: 60px 32px; text-align: center; }
+.hero-c-badge {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 7px 14px; background: #fff; border: 1px solid var(--border-default);
+  border-radius: 9999px; font: 700 12px/1 var(--font-sans); color: var(--color-primary-600);
+}
+.hero-c-h1 { font: 900 50px/1.12 var(--font-display); letter-spacing: -0.025em; color: var(--text-primary); margin: 18px auto 0; max-width: 780px; }
+.hero-c-h1 .accent { color: var(--color-primary-500); }
+.hero-c-sub { font: 400 18px/1.6 var(--font-sans); color: var(--text-secondary); margin: 16px auto 0; max-width: 560px; }
+.hero-c-ctas { display: flex; gap: 12px; justify-content: center; margin-top: 26px; flex-wrap: wrap; }
+.country-preview-grid {
+  display: grid; grid-template-columns: repeat(7,1fr);
+  gap: 12px; margin-top: 44px; max-width: 920px;
+  margin-left: auto; margin-right: auto;
+}
+.country-preview-card {
+  background: #fff; border: 1px solid var(--border-default);
+  border-radius: 14px; padding: 16px 8px; text-align: center;
+}
+.country-preview-card .flag { font-size: 24px; }
+.country-preview-card .name { font: 700 13px/1.2 var(--font-sans); margin-top: 7px; }
+.country-preview-card .desc { font: 500 11px/1.3 var(--font-sans); color: var(--text-tertiary); margin-top: 3px; }
+
+/* ===== SECTION LABELS ===== */
+.section-overline {
+  font: 700 12px/1 var(--font-sans); letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--color-primary-600); margin-bottom: 10px;
+}
+.section-h2 { font: 800 36px/1.15 var(--font-display); letter-spacing: -0.02em; margin: 0; color: var(--text-primary); }
+.section-sub { font: 400 17px/1.6 var(--font-sans); color: var(--text-secondary); margin: 10px 0 0; max-width: 620px; }
+
+/* ===== COMPARE TABLE ===== */
+.compare-section { max-width: 1200px; margin: 0 auto; padding: 80px 32px 56px; }
+.compare-table-wrap {
+  margin-top: 30px; border: 1px solid var(--border-default);
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 8px 28px rgba(42,38,41,0.06);
+}
+.compare-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 880px; font-family: var(--font-sans); }
+thead tr { background: var(--bg-subtle); }
+th { text-align: left; padding: 16px 14px; font: 700 13px/1.2 var(--font-sans); color: var(--text-secondary); }
+th:first-child { padding-left: 18px; }
+th:last-child { padding-right: 18px; }
+tbody tr { border-top: 1px solid var(--border-subtle); transition: background .15s; }
+tbody tr:hover { background: var(--color-primary-50); }
+td { padding: 16px 14px; }
+td:first-child { padding-left: 18px; }
+td:last-child { padding-right: 18px; }
+.td-country-name { font: 700 15px/1.2 var(--font-sans); color: var(--text-primary); }
+.td-country-cities { font: 500 12px/1.3 var(--font-sans); color: var(--text-tertiary); margin-top: 4px; }
+.td-cost { font: 600 14px/1.3 var(--font-sans); color: var(--text-primary); }
+.td-visa { font: 500 13px/1.4 var(--font-sans); color: var(--text-secondary); }
+.td-desc { font: 500 13px/1.5 var(--font-sans); color: var(--text-secondary); }
+.badge { font: 600 12px/1 var(--font-sans); padding: 5px 10px; border-radius: 9999px; white-space: nowrap; }
+.badge-success { color: var(--color-success-fg); background: var(--color-success-bg); }
+.badge-warning { color: var(--color-warning-fg); background: var(--color-warning-bg); }
+.badge-error { color: var(--color-error-fg); background: var(--color-error-bg); }
+.badge-accent { color: var(--color-accent-700); background: var(--color-accent-50); }
+.badge-primary { color: var(--color-primary-600); background: var(--color-primary-50); }
+.compare-note { font: 400 12px/1.5 var(--font-sans); color: var(--text-tertiary); margin: 14px 0 0; }
+
+/* ===== CITY CARDS ===== */
+.cities-section { background: var(--bg-subtle); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+.cities-inner { max-width: 1200px; margin: 0 auto; padding: 80px 32px; }
+.city-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 22px; margin-top: 28px; }
+.city-card {
+  background: #fff; border-radius: 18px; overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 4px 16px rgba(42,38,41,0.05);
+  transition: transform .2s var(--ease-out), box-shadow .2s var(--ease-out);
+}
+.city-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(42,38,41,0.12); }
+.city-card-img { position: relative; height: 170px; }
+.city-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.city-country-badge {
+  position: absolute; top: 12px; left: 12px;
+  background: rgba(255,255,255,0.94); padding: 5px 11px;
+  border-radius: 9999px; font: 700 12px/1 var(--font-sans); color: var(--text-primary);
+}
+.city-card-body { padding: 18px; }
+.city-name { font: 800 18px/1.2 var(--font-display); color: var(--text-primary); }
+.city-desc { font: 500 13px/1.55 var(--font-sans); color: var(--text-secondary); margin: 8px 0 12px; }
+.city-rec { font: 600 12px/1.3 var(--font-sans); color: var(--color-primary-600); }
+
+/* ===== TERM SECTION ===== */
+.term-section { max-width: 1200px; margin: 0 auto; padding: 80px 32px; }
+.term-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+.term-card-light {
+  background: #fff; border: 1px solid var(--border-default);
+  border-radius: 20px; padding: 32px;
+  box-shadow: 0 6px 22px rgba(42,38,41,0.05);
+}
+.term-card-dark {
+  background: var(--bg-inverse); color: #fff;
+  border-radius: 20px; padding: 32px;
+  box-shadow: 0 10px 30px rgba(42,38,41,0.18);
+}
+.term-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 13px; border-radius: 9999px;
+  font: 700 12px/1 var(--font-sans);
+}
+.term-pill-light { background: var(--color-warm-100); color: var(--color-warm-700); }
+.term-pill-dark { background: rgba(255,255,255,0.14); color: #fff; }
+.term-h3 { font: 800 24px/1.25 var(--font-display); margin: 16px 0 6px; }
+.term-desc { font: 500 14px/1.6 var(--font-sans); margin: 0 0 18px; }
+.term-desc-dark { color: rgba(255,255,255,0.78); }
+.term-desc-light { color: var(--text-secondary); }
+.term-points { display: flex; flex-direction: column; gap: 11px; }
+.term-point { display: flex; gap: 10px; align-items: flex-start; font: 500 14px/1.5 var(--font-sans); }
+.check-light { color: var(--color-success-fg); font-weight: 700; }
+.check-dark { color: var(--color-warm-300); font-weight: 700; }
+
+/* ===== MANAGER SECTION ===== */
+.manager-section {
+  background: linear-gradient(180deg,#FFF7F4 0%,var(--bg-subtle) 100%);
+  border-top: 1px solid var(--border-subtle);
+}
+.manager-inner { max-width: 1200px; margin: 0 auto; padding: 80px 32px; }
+.manager-profile-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: center; }
+.manager-portrait-wrap { position: relative; }
+.manager-deco {
+  position: absolute; inset: -14px -14px auto auto;
+  width: 120px; height: 120px;
+  background: var(--color-primary-100); border-radius: 9999px; z-index: 0;
+}
+.manager-portrait { position: relative; z-index: 1; max-width: 394px; display: block; width: 100%; }
+.manager-name-lg { font: 800 36px/1.15 var(--font-display); letter-spacing: -0.02em; margin: 0; color: var(--text-primary); }
+.manager-title-inline { font: 600 22px/1 var(--font-sans); color: var(--text-secondary); }
+.manager-branch-lg { font: 600 15px/1.4 var(--font-sans); color: var(--text-secondary); margin-top: 8px; }
+.manager-quote { font: 400 16px/1.7 var(--font-sans); color: var(--text-secondary); margin: 18px 0 0; max-width: 520px; }
+.manager-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.manager-tag {
+  font: 600 13px/1 var(--font-sans); color: var(--text-primary);
+  background: #fff; border: 1px solid var(--border-default);
+  padding: 9px 14px; border-radius: 9999px;
+}
+.manager-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; }
+.manager-links a, .manager-links span {
+  display: flex; align-items: center; gap: 9px;
+  font: 700 15px/1 var(--font-sans); color: var(--text-primary);
+}
+/* Manager tips */
+.tips-section { margin-top: 60px; }
+.tips-h3 { font: 800 24px/1.25 var(--font-display); color: var(--text-primary); margin: 0 0 6px; }
+.tips-sub { font: 500 14px/1.5 var(--font-sans); color: var(--text-secondary); margin: 0 0 22px; }
+.tips-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+.tip-card {
+  background: #fff; border: 1px solid var(--border-subtle);
+  border-radius: 18px; padding: 24px;
+  box-shadow: 0 4px 16px rgba(42,38,41,0.05);
+  display: flex; gap: 16px;
+}
+.tip-avatar { width: 48px; height: 48px; border-radius: 9999px; object-fit: cover; flex: none; }
+.tip-topic { font: 800 15px/1.3 var(--font-sans); color: var(--color-primary-600); margin-bottom: 7px; }
+.tip-text { font: 500 14px/1.6 var(--font-sans); color: var(--text-primary); margin: 0; }
+
+/* ===== REVIEWS ===== */
+.reviews-section { max-width: 1200px; margin: 0 auto; padding: 80px 32px; }
+.reviews-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+.reviews-rating {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--bg-subtle); border: 1px solid var(--border-default);
+  padding: 10px 16px; border-radius: 14px;
+}
+.rating-num { font: 900 28px/1 var(--font-display); color: var(--text-primary); }
+.stars { color: var(--color-warm-500); font-size: 14px; letter-spacing: 1px; }
+.rating-label { font: 500 12px/1.2 var(--font-sans); color: var(--text-tertiary); margin-top: 3px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.review-card { background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 24px; }
+.review-stars { color: var(--color-warm-500); font-size: 15px; letter-spacing: 1px; }
+.review-text { font: 500 15px/1.65 var(--font-sans); color: var(--text-primary); margin: 12px 0 18px; }
+.review-author { display: flex; align-items: center; gap: 11px; }
+.review-initial {
+  width: 40px; height: 40px; border-radius: 9999px;
+  display: grid; place-items: center;
+  font: 800 15px/1 var(--font-sans);
+}
+.review-initial-red { background: var(--color-primary-100); color: var(--color-primary-600); }
+.review-initial-blue { background: var(--color-accent-100); color: var(--color-accent-700); }
+.review-initial-warm { background: var(--color-warm-100); color: var(--color-warm-700); }
+.review-name { font: 700 14px/1.2 var(--font-sans); color: var(--text-primary); }
+.review-meta { font: 500 12px/1.2 var(--font-sans); color: var(--text-tertiary); margin-top: 3px; }
+.reviews-note { font: 400 12px/1.5 var(--font-sans); color: var(--text-tertiary); margin: 16px 0 0; }
+
+/* ===== CTA SECTION ===== */
+.cta-section { padding: 0 32px 72px; }
+.cta-card {
+  max-width: 1200px; margin: 0 auto;
+  border-radius: 28px; overflow: hidden;
+  background: linear-gradient(120deg,var(--color-primary-600),var(--color-primary-500) 58%,var(--color-primary-400));
+  box-shadow: 0 24px 60px rgba(231,60,40,0.28);
+}
+.cta-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 0; }
+.cta-left { padding: 52px 48px; color: #fff; }
+.cta-h2 { font: 900 34px/1.2 var(--font-display); letter-spacing: -0.02em; margin: 0 0 12px; }
+.cta-desc { font: 400 16px/1.6 var(--font-sans); color: rgba(255,255,255,0.92); margin: 0 0 24px; max-width: 380px; }
+.cta-contacts { display: flex; flex-direction: column; gap: 14px; }
+.cta-contact { display: flex; align-items: center; gap: 13px; }
+.cta-icon {
+  width: 42px; height: 42px; border-radius: 11px;
+  background: rgba(255,255,255,0.18);
+  display: grid; place-items: center; font-size: 18px; flex: none;
+}
+.cta-icon-text { font: 800 12px/1 var(--font-sans); color: #fff; font-size: 11px; }
+.cta-contact-text { font: 700 17px/1 var(--font-sans); color: #fff; }
+.cta-right { background: #fff; padding: 40px; }
+.form-title { font: 800 22px/1.3 var(--font-display); color: var(--text-primary); margin: 0 0 6px; }
+.form-sub { font: 500 13px/1.5 var(--font-sans); color: var(--text-secondary); margin: 0 0 20px; }
+.form-fields { display: flex; flex-direction: column; gap: 13px; }
+label { font: 600 12px/1 var(--font-sans); color: var(--text-secondary); }
+.form-input, .form-select {
+  width: 100%; margin-top: 6px; padding: 12px 14px;
+  border: 1px solid var(--border-default); border-radius: 12px;
+  font: 500 14px/1 var(--font-sans); color: var(--text-primary);
+  outline: none; background: #fff; transition: border-color .2s;
+}
+.form-input:focus, .form-select:focus { border-color: var(--color-primary-400); }
+.form-btn {
+  margin-top: 6px; padding: 14px; width: 100%;
+  background: var(--color-primary-500); color: #fff;
+  border: none; border-radius: 12px; font: 700 15px/1 var(--font-sans);
+  cursor: pointer; transition: background .2s;
+}
+.form-btn:hover { background: var(--color-primary-600); }
+.form-legal { font: 400 11px/1.5 var(--font-sans); color: var(--text-tertiary); margin: 4px 0 0; text-align: center; }
+.form-success { height: 100%; min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.form-success-icon { width: 64px; height: 64px; border-radius: 9999px; background: var(--color-success-bg); display: grid; place-items: center; font-size: 30px; }
+.form-success h3 { font: 800 22px/1.3 var(--font-display); color: var(--text-primary); margin: 18px 0 8px; }
+.form-success p { font: 500 14px/1.6 var(--font-sans); color: var(--text-secondary); margin: 0; }
+
+/* ===== FOOTER ===== */
+.site-footer { background: var(--bg-inverse); color: #fff; }
+.footer-inner { max-width: 1200px; margin: 0 auto; padding: 48px 32px; display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 32px; }
+.footer-logo { height: 28px; width: auto; }
+.footer-about { font: 400 14px/1.7 var(--font-sans); color: rgba(255,255,255,0.7); margin: 16px 0 0; max-width: 320px; }
+.footer-col-title { font: 700 14px/1 var(--font-sans); margin-bottom: 14px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { font: 400 14px/1 var(--font-sans); color: rgba(255,255,255,0.7); transition: color .2s; }
+.footer-links a:hover { color: #fff; }
+.footer-contact-list { display: flex; flex-direction: column; gap: 10px; font: 400 14px/1.4 var(--font-sans); color: rgba(255,255,255,0.7); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); }
+.footer-copyright { max-width: 1200px; margin: 0 auto; padding: 18px 32px; font: 400 12px/1.5 var(--font-sans); color: rgba(255,255,255,0.5); }
+
+/* ===== TWEAKS PANEL ===== */
+.tweaks-toggle {
+  position: fixed; bottom: 24px; right: 24px; z-index: 200;
+  width: 48px; height: 48px; border-radius: 9999px;
+  background: var(--bg-inverse); color: #fff;
+  border: none; cursor: pointer; font-size: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.28); display: grid; place-items: center;
+  transition: transform .2s;
+}
+.tweaks-toggle:hover { transform: rotate(30deg); }
+.tweaks-panel {
+  position: fixed; bottom: 84px; right: 24px; z-index: 200;
+  background: #fff; border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+  border: 1px solid var(--border-default);
+  padding: 22px; width: 260px;
+  display: none;
+}
+.tweaks-panel.open { display: block; }
+.tweaks-title { font: 700 13px/1 var(--font-sans); color: var(--text-primary); margin-bottom: 16px; }
+.tweak-group { margin-bottom: 16px; }
+.tweak-label { font: 600 11px/1 var(--font-sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px; }
+.tweak-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.tweak-btn {
+  padding: 7px 12px; border-radius: 9999px;
+  border: 1px solid var(--border-default);
+  font: 600 12px/1 var(--font-sans); color: var(--text-secondary);
+  background: #fff; cursor: pointer; transition: all .15s;
+}
+.tweak-btn.active {
+  background: var(--color-primary-500); color: #fff;
+  border-color: var(--color-primary-500);
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <img src="project/assets/logo-color.png" alt="종로유학원" class="header-logo">
+    <nav class="header-nav">
+      <a href="#compare">국가 비교</a>
+      <a href="#cities">도시별</a>
+      <a href="#term">단기·장기</a>
+      <a href="#manager">매니저</a>
+      <a href="#reviews">후기</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:053-256-0531" class="header-phone">053-256-0531</a>
+      <a href="#consult" class="btn-primary">무료 상담 신청</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ROOT WRAPPER (photo mood applied here) ===== -->
+<div id="page-root" data-photos="warm">
+
+  <!-- HERO A: 매니저 프로필 분할형 -->
+  <section class="hero hero-a active" id="hero-a">
+    <div class="hero-a-inner">
+      <div class="anim-up">
+        <div class="hero-badge">🎓 영어권 유학 전문가 · 대구지사</div>
+        <h1 class="hero-h1">미국·영국·캐나다·<br>호주·뉴질랜드,<br><span class="accent">어디로</span> 떠나야 할까요?</h1>
+        <p class="hero-sub">7개 영어권 국가를 한눈에 비교하고, 약 20년 경력 <strong style="color:var(--text-primary)">최재봉 팀장</strong>이 예산·목표·기간에 꼭 맞는 길을 1:1로 찾아드립니다.</p>
+        <div class="hero-ctas">
+          <a href="#consult" class="btn-primary-lg">무료 상담 신청 →</a>
+          <a href="#compare" class="btn-outline-lg">7개국 비교 보기</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-val">약 20년</div>
+            <div class="hero-stat-label">상담 노하우</div>
+          </div>
+          <div class="hero-divider"></div>
+          <div>
+            <div class="hero-stat-val">영국문화원</div>
+            <div class="hero-stat-label">인증 상담</div>
+          </div>
+          <div class="hero-divider"></div>
+          <div>
+            <div class="hero-stat-val">미·영·캐·호·뉴·필</div>
+            <div class="hero-stat-label">전 국가 상담</div>
+          </div>
+        </div>
+      </div>
+      <div class="anim-up-delay">
+        <div class="manager-card">
+          <div class="manager-card-head">
+            <div class="manager-avatar-wrap">
+              <img src="project/assets/manager-avatar.png" alt="최재봉 팀장" class="manager-avatar">
+              <div class="manager-online"></div>
+            </div>
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span class="manager-name">최재봉</span>
+                <span class="manager-title-sm">상담팀장</span>
+              </div>
+              <div class="manager-branch">종로유학원 대구지사</div>
+              <div class="manager-badge">★ 영국문화원 인증</div>
+            </div>
+          </div>
+          <div class="card-divider"></div>
+          <div class="manager-contact">
+            <a href="tel:053-256-0531">
+              <span class="contact-icon contact-icon-phone">📞</span>
+              <span class="contact-text">053-256-0531</span>
+            </a>
+            <a href="mailto:dg34@coei.com">
+              <span class="contact-icon contact-icon-mail">✉️</span>
+              <span class="contact-text">dg34@coei.com</span>
+            </a>
+            <div>
+              <span class="contact-icon contact-icon-kakao">TALK</span>
+              <span class="contact-text">카카오톡 <strong>cjbong23</strong></span>
+            </div>
+          </div>
+          <a href="#consult" class="card-cta">최재봉 팀장에게 상담받기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO B: 풀블리드 사진 몰입형 -->
+  <section class="hero hero-b" id="hero-b">
+    <div class="hero-b-inner">
+      <img src="https://loremflickr.com/1600/900/travel,airport?lock=10" alt="" class="hero-b-img">
+      <div class="hero-b-overlay"></div>
+      <div class="hero-b-content anim-up">
+        <div class="hero-b-badge">✈️ 영어권 7개국 유학 가이드</div>
+        <h1 class="hero-b-h1">같은 영어, 전혀 다른 1년.<br>당신의 나라를 찾아드립니다.</h1>
+        <p class="hero-b-sub">미국·영국·캐나다·호주·뉴질랜드·몰타·필리핀. 비용, 비자, 아르바이트, 분위기까지 한눈에 비교하고 최재봉 팀장과 함께 결정하세요.</p>
+        <div class="hero-b-ctas">
+          <a href="#consult" class="btn-primary-lg">무료 상담 신청 →</a>
+          <div class="hero-b-manager-chip">
+            <img src="project/assets/manager-avatar.png" alt="">
+            <div>
+              <div style="font:700 14px/1.1 var(--font-sans);">최재봉 팀장</div>
+              <div style="font:400 12px/1.2 var(--font-sans);color:rgba(255,255,255,0.8);margin-top:3px;">대구지사 · 약 20년 경력</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-b-flags">
+          <span>🇺🇸 미국</span><span>🇬🇧 영국</span><span>🇨🇦 캐나다</span><span>🇦🇺 호주</span><span>🇳🇿 뉴질랜드</span><span>🇲🇹 몰타</span><span>🇵🇭 필리핀</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO C: 비교 프리뷰형 -->
+  <section class="hero hero-c" id="hero-c">
+    <div class="hero-c-inner anim-up">
+      <div class="hero-c-badge">영어권 어학연수 비교 · 종로유학원 대구지사</div>
+      <h1 class="hero-c-h1">7개국, 한 장으로 비교 끝.<br>나머지는 <span class="accent">최재봉 팀장</span>이 함께합니다.</h1>
+      <p class="hero-c-sub">비용·비자·기간이 나라마다 이렇게 다릅니다. 표를 먼저 보고, 막히는 지점은 상담으로 해결하세요.</p>
+      <div class="hero-c-ctas">
+        <a href="#consult" class="btn-primary-lg">무료 상담 신청 →</a>
+        <a href="#compare" class="btn-outline-lg">비교표로 이동</a>
+      </div>
+      <div class="country-preview-grid">
+        <div class="country-preview-card"><div class="flag">🇺🇸</div><div class="name">미국</div><div class="desc">교육 최강</div></div>
+        <div class="country-preview-card"><div class="flag">🇬🇧</div><div class="name">영국</div><div class="desc">정통 영어</div></div>
+        <div class="country-preview-card"><div class="flag">🇨🇦</div><div class="name">캐나다</div><div class="desc">취업·이민</div></div>
+        <div class="country-preview-card"><div class="flag">🇦🇺</div><div class="name">호주</div><div class="desc">워홀 병행</div></div>
+        <div class="country-preview-card"><div class="flag">🇳🇿</div><div class="name">뉴질랜드</div><div class="desc">여유·가성비</div></div>
+        <div class="country-preview-card"><div class="flag">🇲🇹</div><div class="name">몰타</div><div class="desc">지중해</div></div>
+        <div class="country-preview-card"><div class="flag">🇵🇭</div><div class="name">필리핀</div><div class="desc">1:1 집중</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 국가 비교표 ===== -->
+  <section id="compare" class="compare-section">
+    <div class="section-overline">한눈 비교</div>
+    <h2 class="section-h2">영어권 7개국, 핵심만 한 장에</h2>
+    <p class="section-sub">비용·비자·아르바이트·추천 기간을 나란히 비교하세요. 자세한 견적과 학교 선택은 상담에서 도와드립니다.</p>
+    <div class="compare-table-wrap">
+      <div class="compare-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>국가 · 대표 도시</th>
+              <th>4주 학비(약)</th>
+              <th>비자</th>
+              <th>아르바이트</th>
+              <th>추천 기간</th>
+              <th>한 줄 특징</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="td-country-name">🇺🇸 미국</div><div class="td-country-cities">뉴욕 · LA · 보스턴</div></td>
+              <td class="td-cost">180~250만원</td>
+              <td class="td-visa">F-1(학생)<br>/ ESTA 90일</td>
+              <td><span class="badge badge-error">원칙 불가</span></td>
+              <td><span class="badge badge-accent">장기 추천</span></td>
+              <td class="td-desc">세계 최고의 교육 인프라와 다양성, 진학·커리어의 본고장</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇬🇧 영국</div><div class="td-country-cities">런던 · 맨체스터</div></td>
+              <td class="td-cost">150~220만원</td>
+              <td class="td-visa">6개월 무비자<br>/ Student</td>
+              <td><span class="badge badge-warning">제한적</span></td>
+              <td><span class="badge badge-success">단·장기</span></td>
+              <td class="td-desc">정통 영국식 영어와 깊은 역사·문화, 유럽 여행 접근성</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇨🇦 캐나다</div><div class="td-country-cities">토론토 · 밴쿠버</div></td>
+              <td class="td-cost">130~190만원</td>
+              <td class="td-visa">eTA<br>/ Study Permit</td>
+              <td><span class="badge badge-success">가능(Co-op)</span></td>
+              <td><span class="badge badge-accent">장기 추천</span></td>
+              <td class="td-desc">취업·이민 연계가 가장 현실적, 안전하고 중립적인 발음</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇦🇺 호주</div><div class="td-country-cities">시드니 · 멜버른</div></td>
+              <td class="td-cost">130~180만원</td>
+              <td class="td-visa">Student(500)<br>/ 워킹홀리데이</td>
+              <td><span class="badge badge-success">가능(높은 시급)</span></td>
+              <td><span class="badge badge-success">단·장기</span></td>
+              <td class="td-desc">워홀로 비용을 충당하며 영어 학습, 야외 라이프스타일</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇳🇿 뉴질랜드</div><div class="td-country-cities">오클랜드 · 크라이스트처치</div></td>
+              <td class="td-cost">120~170만원</td>
+              <td class="td-visa">NZeTA<br>/ Student</td>
+              <td><span class="badge badge-success">가능(14주~)</span></td>
+              <td><span class="badge badge-accent">장기 추천</span></td>
+              <td class="td-desc">여유롭고 안전한 환경, 합리적 비용과 깨끗한 자연</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇲🇹 몰타</div><div class="td-country-cities">세인트줄리안스</div></td>
+              <td class="td-cost">80~130만원</td>
+              <td class="td-visa">90일 무비자<br>/ 학생</td>
+              <td><span class="badge badge-warning">제한적</span></td>
+              <td><span class="badge badge-primary">단기 추천</span></td>
+              <td class="td-desc">지중해 휴양과 학업을 함께, 유럽권 최고의 가성비</td>
+            </tr>
+            <tr>
+              <td><div class="td-country-name">🇵🇭 필리핀</div><div class="td-country-cities">세부 · 바기오</div></td>
+              <td><div class="td-cost">100~160만원</div><div style="font:500 11px/1 var(--font-sans);color:var(--text-tertiary);margin-top:4px;">(숙식 포함)</div></td>
+              <td class="td-visa">30일 무비자<br>+ SSP</td>
+              <td><span class="badge badge-error">불가</span></td>
+              <td><span class="badge badge-primary">단기 집중</span></td>
+              <td class="td-desc">1:1 집중 수업과 기숙 환경, 영어권 진출 전 기초 다지기</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="compare-note">* 학비는 어학원 그룹수업 기준 대략치이며 학교·환율·시기에 따라 변동됩니다. 숙소·항공·생활비는 별도이며, 정확한 견적은 상담 시 안내드립니다.</p>
+  </section>
+
+  <!-- ===== 도시별 카드 ===== -->
+  <section id="cities" class="cities-section">
+    <div class="cities-inner">
+      <div class="section-overline">도시별 특징</div>
+      <h2 class="section-h2">어떤 도시가 나와 맞을까요?</h2>
+      <p class="section-sub">같은 나라도 도시마다 분위기·비용·생활이 다릅니다. 대표 도시의 핵심을 정리했어요.</p>
+      <div class="city-grid">
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/london,skyline?lock=2" alt="런던">
+            <span class="city-country-badge">🇬🇧 영국</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">런던</div>
+            <p class="city-desc">금융·문화의 세계 중심. 정통 영국식 영어와 미술관·뮤지컬이 일상.</p>
+            <div class="city-rec">추천 · 문화·진학 + 유럽 여행</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/toronto,skyline?lock=1" alt="토론토">
+            <span class="city-country-badge">🇨🇦 캐나다</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">토론토</div>
+            <p class="city-desc">캐나다 최대 도시. 다문화·일자리 기회가 많아 Co-op·취업에 유리.</p>
+            <div class="city-rec">추천 · 취업·이민 연계</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/vancouver,skyline?lock=4" alt="밴쿠버">
+            <span class="city-country-badge">🇨🇦 캐나다</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">밴쿠버</div>
+            <p class="city-desc">바다와 산이 어우러진 자연+도시 밸런스. 온화한 날씨와 한인 인프라.</p>
+            <div class="city-rec">추천 · 첫 유학·생활 안정</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/sydney,skyline?lock=2" alt="시드니">
+            <span class="city-country-badge">🇦🇺 호주</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">시드니</div>
+            <p class="city-desc">해변과 도시가 공존. 워킹홀리데이 선호 1위, 높은 시급의 일자리.</p>
+            <div class="city-rec">추천 · 워홀 + 어학 병행</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/melbourne,skyline?lock=2" alt="멜버른">
+            <span class="city-country-badge">🇦🇺 호주</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">멜버른</div>
+            <p class="city-desc">세계 살기 좋은 도시 단골. 카페·예술의 도시로 차분한 학습 환경.</p>
+            <div class="city-rec">추천 · 감성·문화 + 장기</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/auckland,skyline?lock=1" alt="오클랜드">
+            <span class="city-country-badge">🇳🇿 뉴질랜드</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">오클랜드</div>
+            <p class="city-desc">안전하고 여유로운 분위기. 합리적 생활비로 장기 학습에 부담이 적음.</p>
+            <div class="city-rec">추천 · 여유·가성비 장기</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/boston,skyline?lock=1" alt="보스턴">
+            <span class="city-country-badge">🇺🇸 미국</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">보스턴</div>
+            <p class="city-desc">하버드·MIT의 대학 도시. 학구적인 분위기와 안전한 환경이 강점.</p>
+            <div class="city-rec">추천 · 진학·학업 집중</div>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-card-img">
+            <img src="https://loremflickr.com/600/400/beach?lock=3" alt="세부">
+            <span class="city-country-badge">🇵🇭 필리핀</span>
+          </div>
+          <div class="city-card-body">
+            <div class="city-name">세부</div>
+            <p class="city-desc">1:1 집중 수업과 기숙 환경. 짧은 기간 가성비로 기초를 끌어올리기 좋음.</p>
+            <div class="city-rec">추천 · 단기 집중 · 워홀 전</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 단기 vs 장기 ===== -->
+  <section id="term" class="term-section">
+    <div style="text-align:center;margin-bottom:36px;">
+      <div class="section-overline" style="text-align:center;">기간별 가이드</div>
+      <h2 class="section-h2">단기 연수 vs 장기 유학, 무엇이 맞을까요?</h2>
+    </div>
+    <div class="term-grid">
+      <div class="term-card-light">
+        <div class="term-pill term-pill-light">⚡ 단기 · 4~12주</div>
+        <h3 class="term-h3">짧고 굵게, 경험과 기초</h3>
+        <p class="term-desc term-desc-light">방학·휴가를 활용해 영어 환경을 체험하고 기초 회화를 끌어올리고 싶은 분께.</p>
+        <div class="term-points">
+          <div class="term-point"><span class="check-light">✓</span><span>필리핀 1:1 집중 · 몰타 어학+휴양이 인기</span></div>
+          <div class="term-point"><span class="check-light">✓</span><span>비자 부담이 적고 비용 예측이 쉬움</span></div>
+          <div class="term-point"><span class="check-light">✓</span><span>직장인·대학생 방학 시즌에 최적</span></div>
+        </div>
+      </div>
+      <div class="term-card-dark">
+        <div class="term-pill term-pill-dark">🎯 장기 · 6개월~</div>
+        <h3 class="term-h3" style="color:#fff;">제대로, 진학·취업·이민까지</h3>
+        <p class="term-desc term-desc-dark">유창함과 학위·커리어, 해외 정착까지 바라본다면 장기 플랜이 정답입니다.</p>
+        <div class="term-points">
+          <div class="term-point"><span class="check-dark">✓</span><span>캐나다 Co-op · 호주 워홀+학업이 대표 트랙</span></div>
+          <div class="term-point"><span class="check-dark">✓</span><span>미국·영국 진학(Foundation·대학)으로 연결</span></div>
+          <div class="term-point"><span class="check-dark">✓</span><span>학생비자·서류 준비를 단계별로 동행</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 매니저 프로필 + 한마디 ===== -->
+  <section id="manager" class="manager-section">
+    <div class="manager-inner">
+      <div class="manager-profile-grid">
+        <div class="manager-portrait-wrap">
+          <div class="manager-deco"></div>
+          <img src="project/assets/manager-portrait.png" alt="최재봉 상담팀장" class="manager-portrait">
+        </div>
+        <div>
+          <div class="section-overline">담당 매니저</div>
+          <h2 class="manager-name-lg">최재봉 <span class="manager-title-inline">상담팀장</span></h2>
+          <div class="manager-branch-lg">종로유학원 대구지사 · 영어권 유학 전문가</div>
+          <p class="manager-quote">"나라부터 도시, 학교, 비자까지 — 학생 한 명 한 명에게 꼭 맞는 솔루션을 함께 설계합니다. 처음이어도 괜찮아요. 막막한 부분을 같이 풀어가겠습니다."</p>
+          <div class="manager-tags">
+            <span class="manager-tag">약 20년의 노하우</span>
+            <span class="manager-tag">영국문화원 인증 상담</span>
+            <span class="manager-tag">다양한 분야 진행 경력</span>
+            <span class="manager-tag">대구 지역 최고 경력</span>
+          </div>
+          <div class="manager-links">
+            <a href="tel:053-256-0531">📞 053-256-0531</a>
+            <a href="mailto:dg34@coei.com">✉️ dg34@coei.com</a>
+            <span>💬 카카오 cjbong23</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tips-section">
+        <h3 class="tips-h3">최재봉 팀장의 한마디</h3>
+        <p class="tips-sub">상담 현장에서 가장 많이 드리는 솔직한 조언을 모았어요.</p>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <img src="project/assets/manager-avatar.png" alt="" class="tip-avatar">
+            <div>
+              <div class="tip-topic"># 예산이 빠듯하다면</div>
+              <p class="tip-text">"뉴질랜드·몰타가 의외의 답이 됩니다. 영어권의 질을 유지하면서 비용을 크게 낮출 수 있어요."</p>
+            </div>
+          </div>
+          <div class="tip-card">
+            <img src="project/assets/manager-avatar.png" alt="" class="tip-avatar">
+            <div>
+              <div class="tip-topic"># 취업·이민까지 본다면</div>
+              <p class="tip-text">"캐나다 Co-op이 가장 현실적입니다. 학업과 현지 경력을 동시에 쌓을 수 있어요."</p>
+            </div>
+          </div>
+          <div class="tip-card">
+            <img src="project/assets/manager-avatar.png" alt="" class="tip-avatar">
+            <div>
+              <div class="tip-topic"># 영어가 정말 기초라면</div>
+              <p class="tip-text">"필리핀에서 1:1로 입을 트고 영어권으로 넘어가는 2단계 코스를 자주 추천드려요."</p>
+            </div>
+          </div>
+          <div class="tip-card">
+            <img src="project/assets/manager-avatar.png" alt="" class="tip-avatar">
+            <div>
+              <div class="tip-topic"># 비용을 벌며 가고 싶다면</div>
+              <p class="tip-text">"호주 워홀+어학이 좋습니다. 높은 시급으로 생활비를 충당하며 영어를 늘릴 수 있어요."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 학생 후기 ===== -->
+  <section id="reviews" class="reviews-section">
+    <div class="reviews-head">
+      <div>
+        <div class="section-overline">학생 후기</div>
+        <h2 class="section-h2">먼저 떠난 학생들의 이야기</h2>
+      </div>
+      <div class="reviews-rating">
+        <span class="rating-num">4.9</span>
+        <div>
+          <div class="stars">★★★★★</div>
+          <div class="rating-label">네이버 지도 리뷰 기준</div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"캐나다 Co-op 준비가 막막했는데 단계마다 챙겨주셔서 토론토에 무사히 정착했어요. 비자 서류까지 완벽했습니다."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-red">김</div>
+          <div><div class="review-name">김O연</div><div class="review-meta">캐나다 컬리지 · 2024</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"미국 F-1 비자 인터뷰가 제일 걱정이었는데 모의 인터뷰까지 해주셔서 한 번에 통과했어요. 강력 추천합니다."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-blue">이</div>
+          <div><div class="review-name">이O호</div><div class="review-meta">미국 어학연수 · 2024</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"호주 워홀 비자부터 숙소, 아르바이트 연결까지 한 번에 해결됐어요. 혼자였으면 절대 못 했을 거예요."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-warm">박</div>
+          <div><div class="review-name">박O지</div><div class="review-meta">호주 워킹홀리데이 · 2023</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"영어가 정말 기초였는데 필리핀에서 입을 트고 영국으로 넘어가는 코스를 추천받았어요. 결과적으로 최고의 선택이었습니다."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-red">정</div>
+          <div><div class="review-name">정O우</div><div class="review-meta">필리핀·영국 · 2023</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"대구에서 직접 상담받을 수 있어 편했어요. 예산에 맞춰 뉴질랜드를 제안해주셨는데 정말 만족스러운 1년이었습니다."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-blue">최</div>
+          <div><div class="review-name">최O진</div><div class="review-meta">뉴질랜드 어학연수 · 2024</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"상담이 정말 솔직했어요. 무리한 권유 없이 제 상황에 맞는 몰타 단기를 추천해주셔서 부담 없이 다녀왔습니다."</p>
+        <div class="review-author">
+          <div class="review-initial review-initial-warm">한</div>
+          <div><div class="review-name">한O서</div><div class="review-meta">몰타 어학연수 · 2023</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="reviews-note">* 게재된 후기는 상담 사례를 바탕으로 한 예시이며, 실제 네이버 지도 리뷰로 교체할 수 있습니다.</p>
+  </section>
+
+  <!-- ===== 무료 상담 CTA ===== -->
+  <section id="consult" class="cta-section">
+    <div class="cta-card">
+      <div class="cta-grid">
+        <div class="cta-left">
+          <h2 class="cta-h2">오늘 상담하면,<br>내년엔 그곳에 있어요</h2>
+          <p class="cta-desc">상담은 100% 무료이며 부담 없이 진행됩니다. 최재봉 팀장이 직접 답변드려요.</p>
+          <div class="cta-contacts">
+            <a href="tel:053-256-0531" class="cta-contact">
+              <span class="cta-icon">📞</span>
+              <span class="cta-contact-text">053-256-0531</span>
+            </a>
+            <a href="mailto:dg34@coei.com" class="cta-contact">
+              <span class="cta-icon">✉️</span>
+              <span class="cta-contact-text">dg34@coei.com</span>
+            </a>
+            <div class="cta-contact">
+              <span class="cta-icon"><span class="cta-icon-text">TALK</span></span>
+              <span class="cta-contact-text">카카오톡 cjbong23</span>
+            </div>
+          </div>
+        </div>
+        <div class="cta-right">
+          <div id="form-area">
+            <h3 class="form-title">무료 상담 신청</h3>
+            <p class="form-sub">연락처를 남겨주시면 1일 내 연락드려요.</p>
+            <div class="form-fields">
+              <div><label for="f-name">이름</label><input id="f-name" class="form-input" placeholder="홍길동" type="text"></div>
+              <div><label for="f-phone">연락처</label><input id="f-phone" class="form-input" placeholder="010-0000-0000" type="tel"></div>
+              <div>
+                <label for="f-country">관심 국가</label>
+                <select id="f-country" class="form-select">
+                  <option>미국</option><option>영국</option><option>캐나다</option>
+                  <option>호주</option><option>뉴질랜드</option><option>몰타</option>
+                  <option>필리핀</option><option>아직 고민 중</option>
+                </select>
+              </div>
+              <button class="form-btn" id="form-submit" onclick="submitForm()">상담 신청하기</button>
+              <p class="form-legal">상담은 100% 무료이며, 개인정보는 상담 목적에만 이용됩니다.</p>
+            </div>
+          </div>
+          <div id="form-success" style="display:none;" class="form-success">
+            <div class="form-success-icon">✓</div>
+            <h3>신청이 접수되었어요</h3>
+            <p>최재봉 팀장이 1일 내에 연락드릴게요.<br>편히 기다려 주세요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <img src="project/assets/logo-white.png" alt="종로유학원" class="footer-logo">
+        <p class="footer-about">38년간 함께한 대한민국 유학 1번지. 대구지사 최재봉 팀장이 영어권 유학의 첫 걸음부터 정착까지 함께합니다.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">바로가기</div>
+        <div class="footer-links">
+          <a href="#compare">국가 비교</a>
+          <a href="#cities">도시별 특징</a>
+          <a href="#manager">담당 매니저</a>
+          <a href="#reviews">학생 후기</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">대구지사 상담</div>
+        <div class="footer-contact-list">
+          <span>📞 053-256-0531</span>
+          <span>✉️ dg34@coei.com</span>
+          <span>💬 카카오 cjbong23</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">© 2026 종로유학원 대구지사. Chongro Overseas Educational Institute.</div>
+    </div>
+  </footer>
+
+</div><!-- #page-root -->
+
+<!-- ===== TWEAKS PANEL ===== -->
+<button class="tweaks-toggle" onclick="toggleTweaks()" title="디자인 조정">⚙</button>
+<div class="tweaks-panel" id="tweaks-panel">
+  <div class="tweaks-title">디자인 조정</div>
+
+  <div class="tweak-group">
+    <div class="tweak-label">히어로 스타일</div>
+    <div class="tweak-options" id="tweak-hero">
+      <button class="tweak-btn active" onclick="setHero('a',this)">프로필형</button>
+      <button class="tweak-btn" onclick="setHero('b',this)">사진형</button>
+      <button class="tweak-btn" onclick="setHero('c',this)">비교형</button>
+    </div>
+  </div>
+
+  <div class="tweak-group">
+    <div class="tweak-label">강조 색조</div>
+    <div class="tweak-options" id="tweak-accent">
+      <button class="tweak-btn active" onclick="setAccent('vermilion',this)">버밀리언</button>
+      <button class="tweak-btn" onclick="setAccent('sky',this)">스카이</button>
+      <button class="tweak-btn" onclick="setAccent('gold',this)">골드</button>
+    </div>
+  </div>
+
+  <div class="tweak-group">
+    <div class="tweak-label">사진 분위기</div>
+    <div class="tweak-options" id="tweak-photo">
+      <button class="tweak-btn" onclick="setPhoto('color',this)">컬러</button>
+      <button class="tweak-btn active" onclick="setPhoto('warm',this)">따뜻하게</button>
+      <button class="tweak-btn" onclick="setPhoto('bw',this)">흑백</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== TWEAKS PANEL =====
+function toggleTweaks() {
+  document.getElementById('tweaks-panel').classList.toggle('open');
+}
+
+function setActive(groupId, btn) {
+  document.querySelectorAll('#' + groupId + ' .tweak-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function setHero(id, btn) {
+  setActive('tweak-hero', btn);
+  document.querySelectorAll('.hero').forEach(h => h.classList.remove('active'));
+  document.getElementById('hero-' + id).classList.add('active');
+}
+
+const ACCENT_VARS = {
+  vermilion: {},
+  sky: {
+    '--color-primary-50':  '#EAF4FB',
+    '--color-primary-100': '#C9E2F5',
+    '--color-primary-200': '#C9E2F5',
+    '--color-primary-300': '#6FB4E6',
+    '--color-primary-400': '#2188D9',
+    '--color-primary-500': '#2188D9',
+    '--color-primary-600': '#1A6FB5',
+    '--color-primary-700': '#155A93',
+  },
+  gold: {
+    '--color-primary-50':  '#FFF8E8',
+    '--color-primary-100': '#FFF0CC',
+    '--color-primary-200': '#FFE4A3',
+    '--color-primary-300': '#FFD166',
+    '--color-primary-400': '#F5A623',
+    '--color-primary-500': '#F5A623',
+    '--color-primary-600': '#D98E12',
+    '--color-primary-700': '#B97608',
+  }
+};
+const ACCENT_DEFAULTS = {
+  '--color-primary-50':  '#FFF1EE',
+  '--color-primary-100': '#FFDED7',
+  '--color-primary-200': '#FFB9AC',
+  '--color-primary-300': '#FB8E7A',
+  '--color-primary-400': '#F26350',
+  '--color-primary-500': '#E73C28',
+  '--color-primary-600': '#CC2D1B',
+  '--color-primary-700': '#A62313',
+};
+
+function setAccent(name, btn) {
+  setActive('tweak-accent', btn);
+  const vars = name === 'vermilion' ? ACCENT_DEFAULTS : ACCENT_VARS[name];
+  const root = document.documentElement;
+  Object.entries(vars).forEach(([k, v]) => root.style.setProperty(k, v));
+}
+
+function setPhoto(mood, btn) {
+  setActive('tweak-photo', btn);
+  document.getElementById('page-root').dataset.photos = mood;
+}
+
+// ===== FORM SUBMIT =====
+function submitForm() {
+  document.getElementById('form-area').style.display = 'none';
+  document.getElementById('form-success').style.display = 'flex';
+}
+
+// Close tweaks panel when clicking outside
+document.addEventListener('click', function(e) {
+  const panel = document.getElementById('tweaks-panel');
+  const toggle = document.querySelector('.tweaks-toggle');
+  if (!panel.contains(e.target) && !toggle.contains(e.target)) {
+    panel.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
